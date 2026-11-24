@@ -7,7 +7,7 @@ I organized the project into three main folders: data, where I store the origina
 
 I divided the text into chunks of up to 50 words and the audio and video into segments of 15 seconds. After this process, I obtained 30 chunks from the 20 original files.
 
-Vectorization
+##Vectorization
 
 For the vectorization, I decided to use ImageBind, a pretrained model developed by Meta. I chose this model because it allows me to convert different types of data into embeddings within the same vector space.
 
@@ -15,7 +15,7 @@ For text, images and audio, I generated the embeddings directly. For videos, I e
 
 Each embedding contains 1024 numerical values. I also normalized the vectors and assigned a unique ID and metadata to each one, including the recipe name, modality and original file.
 
-Pinecone
+##Pinecone
 
 Finally, I created an index in Pinecone and uploaded the 30 embeddings with their metadata. I used cosine similarity to compare the vectors.
 
