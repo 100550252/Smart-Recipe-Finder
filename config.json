@@ -1,0 +1,20 @@
+{
+    "project": "Smart Recipe Finder",
+    "model": "ImageBind Huge",
+    "embedding_dimension": 1024,
+    "metric": "cosine",
+    "normalized": true,
+    "total_recipes": 6,
+    "total_embeddings": 31,
+    "modalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+    ],
+    "text_chunk_size": 50,
+    "audio_chunk_seconds": 15,
+    "video_chunk_seconds": 15,
+    "video_visual_weight": 0.5,
+    "video_audio_weight": 0.5
+}
